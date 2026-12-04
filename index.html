@@ -2,6 +2,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Portal Alumno UCP</title>
+<script>
+/* Modo aplicación (PWA): solo cuando la página está publicada en GitHub Pages o se prueba en local. */
+(function(){if(!/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname))return;
+ const h=document.head,add=(t,a)=>{const e=document.createElement(t);for(const k in a)e.setAttribute(k,a[k]);h.appendChild(e)};
+ add('link',{rel:'manifest',href:'manifest.webmanifest'});add('meta',{name:'theme-color',content:'#1E4FD6'});
+ add('link',{rel:'apple-touch-icon',href:'icons/apple-touch-icon.png'});add('link',{rel:'icon',type:'image/png',href:'icons/icon-192.png'});
+ add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});add('meta',{name:'mobile-web-app-capable',content:'yes'});
+ add('meta',{name:'apple-mobile-web-app-title',content:'Portal UCP'});add('meta',{name:'apple-mobile-web-app-status-bar-style',content:'default'});
+ if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));})();
+</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
